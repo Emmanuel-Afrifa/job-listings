@@ -27,8 +27,8 @@ Users should be able to:
 - Filter lists
 
 ### Links
-- [Github repository](https://github.com/Emmanuel-Afrifa/advanced-rock-paper-scissor)
-- [Deployed site](https://fun-rock-paper-scissors-sol.netlify.app/)
+- [Github repository](https://github.com/Emmanuel-Afrifa/job-listings)
+- [Deployed site](https://job-listings-sol.vercel.app/)
 
 ## Process
 ### Tools Used
